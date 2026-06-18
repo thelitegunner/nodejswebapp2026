@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NodeConsoleApp4/NodeConsoleApp4.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

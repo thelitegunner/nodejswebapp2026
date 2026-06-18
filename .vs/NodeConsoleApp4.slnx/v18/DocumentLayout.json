@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\public\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\public\\script.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\public\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\public\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\public\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\public\\dashboard.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\server.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\.vscode\\launch.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\.vscode\\launch.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\public\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\public\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\models\\course.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\models\\course.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\models\\student.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\models\\student.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|c:\\users\\admin\\source\\repos\\nodeconsoleapp4\\nodeconsoleapp4\\nodeconsoleapp4.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C38C8B69-EC5F-11C8-D428-163C9321E60C}|NodeConsoleApp4\\NodeConsoleApp4.esproj|solutionrelative:nodeconsoleapp4\\nodeconsoleapp4.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launch.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\.vscode\\launch.json",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\.vscode\\launch.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\.vscode\\launch.json",
+              "RelativeToolTip": "NodeConsoleApp4\\.vscode\\launch.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T01:00:46.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "script.js",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\public\\script.js",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\public\\script.js",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\public\\script.js",
+              "RelativeToolTip": "NodeConsoleApp4\\public\\script.js",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAgwLQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-11T00:54:44.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\public\\style.css",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\public\\style.css",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\public\\style.css",
+              "RelativeToolTip": "NodeConsoleApp4\\public\\style.css",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwDgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-06-11T00:54:15.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\public\\index.html",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\public\\index.html",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\public\\index.html",
+              "RelativeToolTip": "NodeConsoleApp4\\public\\index.html",
+              "ViewState": "AgIAABIAAAAAAAAAAAAswCsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-06-11T00:53:49.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "server.js",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\server.js",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\server.js",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\server.js",
+              "RelativeToolTip": "NodeConsoleApp4\\server.js",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAmwOMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-11T00:52:58.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Course.js",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\models\\Course.js",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\models\\Course.js",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\models\\Course.js",
+              "RelativeToolTip": "NodeConsoleApp4\\models\\Course.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-11T00:52:37.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Student.js",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\models\\Student.js",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\models\\Student.js",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\models\\Student.js",
+              "RelativeToolTip": "NodeConsoleApp4\\models\\Student.js",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-11T00:52:00.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\.env",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\.env",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\.env",
+              "RelativeToolTip": "NodeConsoleApp4\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-11T00:51:21.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dashboard.html",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\public\\dashboard.html",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\public\\dashboard.html",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\public\\dashboard.html",
+              "RelativeToolTip": "NodeConsoleApp4\\public\\dashboard.html",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-06-11T00:50:25.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "package-lock.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\package-lock.json",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\package-lock.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\package-lock.json",
+              "RelativeToolTip": "NodeConsoleApp4\\package-lock.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T00:56:48.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\package.json",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\package.json",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\package.json",
+              "RelativeToolTip": "NodeConsoleApp4\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T00:50:40.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NodeConsoleApp4",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\NodeConsoleApp4.esproj",
+              "RelativeDocumentMoniker": "NodeConsoleApp4\\NodeConsoleApp4.esproj",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\NodeConsoleApp4\\NodeConsoleApp4\\NodeConsoleApp4.esproj",
+              "RelativeToolTip": "NodeConsoleApp4\\NodeConsoleApp4.esproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-11T00:51:07.871Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

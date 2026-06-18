@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Dashboard</h1>
+
+        <p id="welcomeMessage">
+            Welcome to the Student Portal
+        </p>
+
+        <button onclick="logout()">
+            Logout
+        </button>
+
+        <hr>
+
+        <h2>Available Courses</h2>
+
+        <div id="courses">
+            <p>Loading courses...</p>
+        </div>
+
+        <hr>
+
+        <h2>Registered Courses</h2>
+
+        <div id="mycourses">
+            <p>No registered courses yet.</p>
+        </div>
+
+        <h2>Add New Course</h2>
+
+        <div class="course-form">
+
+            <input type="text" id="courseCode" placeholder="Course Code (e.g ICT102)">
+            <input type="text" id="courseName" placeholder="Course Name">
+
+            <button onclick="addCourse()">
+                Add Course
+            </button>
+
+        </div>
+
+        <hr>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+
+        function logout() {
+            localStorage.removeItem("token");
+            window.location.href = "index.html";
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+
+            const token = localStorage.getItem("token");
+
+            if (!token) {
+                alert("Please login first.");
+                window.location.href = "index.html";
+                return;
+            }
+
+            if (typeof loadCourses === "function") {
+                loadCourses();
+            }
+
+            if (typeof loadMyCourses === "function") {
+                loadMyCourses();
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
